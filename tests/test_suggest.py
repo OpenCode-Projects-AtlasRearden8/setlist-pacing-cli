@@ -54,7 +54,7 @@ def test_request_suggestion_sends_openai_payload_and_returns_content():
         "prompt text",
         base_url="http://example.test/v1/",
         model="test-model",
-        api_key="secret-key",
+        api_key="dummy-value",
         timeout=12.5,
         transport=fake_transport,
     )
@@ -65,7 +65,7 @@ def test_request_suggestion_sends_openai_payload_and_returns_content():
     assert captured["payload"]["stream"] is False
     assert captured["payload"]["messages"][0]["role"] == "system"
     assert captured["payload"]["messages"][1] == {"role": "user", "content": "prompt text"}
-    assert captured["headers"]["Authorization"] == "Bearer secret-key"
+    assert captured["headers"]["Authorization"] == "Bearer dummy-value"
     assert captured["timeout"] == 12.5
 
 
