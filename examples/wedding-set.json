@@ -1,0 +1,81 @@
+{
+  "name": "Riverside Wedding Reception",
+  "transition_seconds": 20,
+  "songs": [
+    {
+      "title": "Signed, Sealed, Delivered",
+      "duration": "3:20",
+      "key": "F",
+      "energy": 4,
+      "notes": "Opener"
+    },
+    {
+      "title": "Valerie",
+      "duration": "3:55",
+      "key": "Eb",
+      "energy": 5
+    },
+    {
+      "title": "Uptown Funk",
+      "duration": "4:30",
+      "key": "C",
+      "energy": 5
+    },
+    {
+      "title": "At Last",
+      "duration": "3:00",
+      "key": "C",
+      "energy": 2,
+      "notes": "Dedication"
+    },
+    {
+      "title": "Make You Feel My Love",
+      "duration": "3:30",
+      "key": "Bb",
+      "energy": 1
+    },
+    {
+      "title": "Perfect",
+      "duration": "4:20",
+      "key": "Ab",
+      "energy": 2
+    },
+    {
+      "title": "Shut Up and Dance",
+      "duration": "3:40",
+      "key": "D",
+      "energy": 5
+    },
+    {
+      "title": "Mr. Brightside",
+      "duration": "3:40",
+      "key": "Db",
+      "energy": 5
+    },
+    {
+      "title": "Don't Stop Believin'",
+      "duration": "4:10",
+      "key": "E",
+      "energy": 5
+    },
+    {
+      "title": "Sweet Caroline",
+      "duration": "3:30",
+      "key": "B",
+      "energy": 4
+    },
+    {
+      "title": "Piano Man",
+      "duration": "5:40",
+      "key": "C",
+      "energy": 2
+    },
+    {
+      "title": "Closing Time",
+      "duration": "4:20",
+      "key": "G",
+      "energy": 3,
+      "notes": "Last call"
+    }
+  ]
+}
